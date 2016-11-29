@@ -1,0 +1,2 @@
+## How to contribute
+Although we know that this isn't even close to the most popular post-exploitation script out there, please feel free to contribute in any way ___you think would help improve it___. Just fork the repo, make your changes, and make a pull request when you think you've _tested your code_ and think it's generally ready to go in the script.
